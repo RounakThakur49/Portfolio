@@ -10,6 +10,7 @@
 
 # production
 /build
+/build-portfolio*
 
 # misc
 .DS_Store

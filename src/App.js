@@ -96,6 +96,8 @@ const heroStats = [
   },
 ];
 
+const cvUrl = `${process.env.PUBLIC_URL || ''}/Rounak-Thakur-CV.pdf`;
+
 function App() {
   useEffect(() => {
     const revealItems = Array.from(document.querySelectorAll('.reveal'));
@@ -174,7 +176,7 @@ function App() {
               <a className="button button-primary" href="#contact">
                 Contact me
               </a>
-              <a className="button button-secondary" href="/Rounak-Thakur-CV.pdf" target="_blank" rel="noreferrer">
+              <a className="button button-secondary" href={cvUrl} target="_blank" rel="noreferrer">
                 Download CV
               </a>
             </div>
